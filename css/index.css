@@ -1,0 +1,90 @@
+.navbar-header a{
+	font-size: 3.5em;
+	color: black;
+	margin-top: 5px;
+	margin-bottom: 5px; /*logo*/
+}
+.collapse{
+	margin-top: 5px;
+	font-family: 'Quicksand', sans-serif;
+}
+.collapse a{
+	font-weight: bold;
+	color:#585858;
+	font-size: 1.2em;
+}/*menu*/
+.carousel-caption{
+	font-family: 'Gloria Hallelujah', cursive;
+	font-size: 2.5em;
+	text-shadow: 3px 3px #000;
+}/*texto banner*/
+.ico img{
+	margin: 0 auto;
+	display: block;
+}
+.iconos h4{
+	font-weight: bold;
+	font-family: 'Quicksand', sans-serif;
+}/*iconos*/
+.caption{
+	font-family: 'Quicksand', sans-serif;
+}/*productos recomendados*/
+.media{
+	font-family: 'Quicksand', sans-serif;
+	}/*productos destacados*/
+.redes{
+	margin-top: 30px;
+}
+.redes img{
+	margin: 0 auto;
+	display: block;
+}	
+.titulophp{
+	font-family: 'Quicksand', sans-serif;
+	font-size: 1.5em;
+}
+.enlacephp{
+	font-family: 'Quicksand', sans-serif;	
+	font-size: 1.5em;
+	background-color: #C8C8C8;
+	width: 40%;
+	margin: 0 auto;
+	display: block;
+}
+
+.mantenimiento{
+	font-family: 'Quicksand', sans-serif;
+}
+.mantenimiento input{
+	width: 30%;
+}
+.mantenimiento p{
+	font-weight: bold;
+	font-size: 1.7em;
+}
+.agrandarp{
+	font-size: 2em;
+	color: white;
+}
+img.productocon{
+	margin-left: auto;
+	margin-right: auto;
+	display: block;
+}
+.mantenimiento input[type="submit"]{
+	width: 15%;
+	height: 30px;
+	border: 1px solid black;
+}
+.btn-adjuntar input[type="file"]{
+	height: 30px;
+}
+select.select{
+	width: 15%;
+	height: 30px;
+	border: 1px solid black;
+}
+.flex img{
+	width: 150px;
+	height: 150px;
+}
